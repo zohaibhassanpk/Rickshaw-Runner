@@ -46,6 +46,19 @@ Detailed project documentation is included here:
 
 - `Assets/documentation/Rickshaw_Runner_Document.pdf`
 
+## Screenshots And Gameplay GIF
+
+Project media can be added in the `media` folder.
+
+- Add your screenshots and gameplay GIF files in `media`
+- Naming and capture guidance is available in `media/README.md`
+
+Once files are added, embed them in this README using markdown image tags, for example:
+
+```md
+![Gameplay](media/gameplay-loop.gif)
+```
+
 ## Repository
 
 GitHub repo: https://github.com/zohaibhassanpk/Rickshaw-Runner
